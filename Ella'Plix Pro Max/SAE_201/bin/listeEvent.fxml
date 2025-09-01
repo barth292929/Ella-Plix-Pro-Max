@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="528.0" prefWidth="600.0" style="-fx-border-color: #818AFF; -fx-border-width: 2;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="vue.CtrlListeEvent">
+   <children>
+      <ListView fx:id="lvListeEvent" layoutX="33.0" layoutY="30.0" prefHeight="395.0" prefWidth="450.0" style="-fx-background-color: #F2EEFF;" AnchorPane.bottomAnchor="60.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="140.0" AnchorPane.topAnchor="20.0" />
+      <Button fx:id="bnAjouterListeEvent" layoutX="511.0" layoutY="40.0" minWidth="100.0" mnemonicParsing="false" onMouseClicked="#clicAjouterListeEvent" style="-fx-background-color: #BFB2FF;" text="Ajouter" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="40.0" />
+      <Button fx:id="bnModifierListeEvent" layoutX="480.0" layoutY="80.0" minWidth="100.0" mnemonicParsing="false" onMouseClicked="#clicModifierListeEvent" style="-fx-background-color: #BFB2FF;" text="Modifier" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="85.0" />
+      <Button fx:id="bnSupprimerListeEvent" layoutX="480.0" layoutY="120.0" minWidth="100.0" mnemonicParsing="false" onMouseClicked="#clicSupprimerListeEvent" style="-fx-background-color: #BFB2FF;" text="Supprimer" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="130.0" />
+      <Button fx:id="bnDetailsListeEvent" layoutX="480.0" layoutY="160.0" minWidth="100.0" mnemonicParsing="false" onMouseClicked="#clicDetailsListeEvent" style="-fx-background-color: #BFB2FF;" text="Détails" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="175.0" />
+      <Button fx:id="bnFermerListeEvent" layoutX="480.0" layoutY="345.0" minWidth="100.0" mnemonicParsing="false" onMouseClicked="#clicFermerListeEvent" style="-fx-background-color: #BFB2FF;" text="Fermer" AnchorPane.bottomAnchor="20.0" AnchorPane.rightAnchor="20.0" />
+      <ChoiceBox fx:id="menuTriListeEvent" layoutX="179.0" layoutY="480.0" onMouseClicked="#clicTriListeEvent" prefWidth="150.0" style="-fx-background-color: #BFB2FF;" AnchorPane.bottomAnchor="20.0" AnchorPane.leftAnchor="180.0" AnchorPane.rightAnchor="270.0" AnchorPane.topAnchor="480.0" />
+   </children>
+</AnchorPane>

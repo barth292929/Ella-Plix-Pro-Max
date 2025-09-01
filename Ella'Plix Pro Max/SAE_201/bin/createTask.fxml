@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="475.0" prefWidth="491.0" spacing="20.0" style="-fx-border-color: #818AFF; -fx-border-width: 2;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="vue.CtrlCreateTask">
+   <children>
+      <HBox alignment="CENTER_LEFT">
+         <children>
+            <Label minWidth="54.0" prefHeight="18.0" prefWidth="88.0" style="-fx-font-weight: bold; -fx-border-color: #BE8FFA; -fx-border-width: 0 0 2 2;" text="Nom  tache : ">
+               <HBox.margin>
+                  <Insets right="5.0" />
+               </HBox.margin></Label>
+            <TextField fx:id="txtMatricule" prefHeight="26.0" prefWidth="271.0" style="-fx-background-color: #F2EEFF; -fx-border-color: #BFB2FF; -fx-border-radius: 5;" />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER_LEFT" layoutX="20.0" layoutY="20.0">
+         <children>
+            <Label minWidth="100.0" text="Description : " />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER_LEFT" layoutX="20.0" layoutY="65.0">
+         <children>
+            <TextArea fx:id="txtDescription" prefHeight="115.0" prefWidth="440.0" style="-fx-background-color: #BFB2FF;" />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER_LEFT" layoutX="20.0" layoutY="110.0" spacing="20.0">
+         <children>
+            <VBox prefHeight="175.0" prefWidth="307.0">
+               <children>
+                  <Label text="Bénévoles :" />
+                  <TableView fx:id="tvBenevoles" prefHeight="157.0" prefWidth="268.0" style="-fx-border-color: #BFB2FF; -fx-background-color: #F2EEFF;">
+                    <columns>
+                      <TableColumn prefWidth="75.0" text="Nom" />
+                      <TableColumn prefWidth="75.0" text="Prénom" />
+                        <TableColumn prefWidth="156.0" text="Contact" />
+                    </columns>
+                  </TableView>
+               </children>
+            </VBox>
+            <VBox prefHeight="200.0" prefWidth="100.0" spacing="5.0">
+               <children>
+                  <Button fx:id="bnAJouterBenevoles" mnemonicParsing="false" onMouseClicked="#clickAjouterBenevole" prefHeight="0.0" prefWidth="100.0" style="-fx-background-color: #BFB2FF;" text="Ajouter" />
+                  <Button fx:id="bnSupprimerBenevole" mnemonicParsing="false" onMouseClicked="#clickSupprimerBenevole" prefWidth="100.0" style="-fx-background-color: #BFB2FF;" text="Supprimer" />
+               </children>
+               <HBox.margin>
+                  <Insets top="20.0" />
+               </HBox.margin>
+            </VBox>
+         </children>
+      </HBox>
+      <HBox alignment="TOP_RIGHT" spacing="10.0">
+         <children>
+            <Button fx:id="bnAnnuler" mnemonicParsing="false" onMouseClicked="#clickAnnulerTask" prefWidth="100.0" style="-fx-background-color: #BFB2FF;" text="Annuler" />
+            <Button fx:id="bnOK" mnemonicParsing="false" onMouseClicked="#clickValiderTask" prefWidth="100.0" style="-fx-background-color: #BFB2FF;" text="OK" />
+         </children>
+         <padding>
+            <Insets left="100.0" top="20.0" />
+         </padding>
+      </HBox>
+   </children>
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+</VBox>

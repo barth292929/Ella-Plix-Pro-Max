@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="550.0" prefWidth="600.0" spacing="20.0" style="-fx-border-color: #818AFF; -fx-border-width: 2;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="vue.CtrlMoreInfos">
+   <children>
+      <HBox alignment="CENTER_LEFT">
+         <children>
+            <Label minWidth="54.0" prefHeight="18.0" prefWidth="140.0" style="-fx-font-weight: bold; -fx-border-color: #BE8FFA; -fx-border-width: 0 0 2 2; -fx-font-size: 15;" text="Nom  évènement :">
+               <HBox.margin>
+                  <Insets right="5.0" />
+               </HBox.margin></Label>
+            <TextField fx:id="txtNomInfoEvent" disable="true" editable="false" prefHeight="26.0" prefWidth="315.0" style="-fx-background-color: #F2EEFF; -fx-border-color: #BFB2FF; -fx-border-radius: 5;" />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER_LEFT" layoutX="20.0" layoutY="20.0">
+         <children>
+            <Label minWidth="100.0" style="-fx-border-color: #BE8FFA; -fx-border-width: 0 0 2 2; -fx-font-size: 14;" text="Informations : " />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER_LEFT" layoutX="20.0" layoutY="65.0">
+         <children>
+            <VBox prefHeight="200.0" prefWidth="280.0" spacing="10.0">
+               <children>
+                  <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="200.0">
+                     <children>
+                        <Label text="Date :">
+                           <HBox.margin>
+                              <Insets right="48.0" />
+                           </HBox.margin>
+                        </Label>
+                        <DatePicker fx:id="dateInfoEvent" disable="true" editable="false" prefWidth="150.0" style="-fx-background-color: #F2EEFF; -fx-border-color: #BFB2FF; -fx-border-radius: 5;" />
+                     </children>
+                  </HBox>
+                  <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="200.0">
+                     <children>
+                        <Label text="Lieu :">
+                           <HBox.margin>
+                              <Insets right="52.0" />
+                           </HBox.margin>
+                        </Label>
+                        <ComboBox fx:id="lieuInfoEvent" disable="true" prefWidth="150.0" style="-fx-background-color: #F2EEFF; -fx-border-color: #BFB2FF; -fx-border-radius: 5;" />
+                     </children>
+                  </HBox>
+                  <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="200.0">
+                     <children>
+                        <Label text="Prix entrée :">
+                           <HBox.margin>
+                              <Insets right="10.0" />
+                           </HBox.margin>
+                        </Label>
+                        <TextField fx:id="txtPrixInfoEvent" disable="true" editable="false" prefWidth="150.0" style="-fx-background-color: #F2EEFF; -fx-border-color: #BFB2FF; -fx-border-radius: 5;" />
+                     </children>
+                  </HBox>
+               </children>
+               <padding>
+                  <Insets top="15.0" />
+               </padding></VBox>
+            <VBox prefHeight="200.0" prefWidth="280.0">
+               <children>
+                  <VBox prefHeight="200.0" prefWidth="100.0">
+                     <children>
+                        <VBox prefHeight="200.0" prefWidth="100.0">
+                           <children>
+                              <Label text="Sponsors : " />
+                              <ListView fx:id="lvSponsors" disable="true" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #F2EEFF;" />
+                           </children>
+                        </VBox>
+                     </children>
+                  </VBox>
+               </children></VBox>
+         </children>
+      </HBox>
+      <HBox alignment="CENTER_LEFT" layoutX="20.0" layoutY="110.0" spacing="20.0">
+         <children>
+            <VBox prefHeight="131.0" prefWidth="565.0">
+               <children>
+                  <Label text="Attribution des taches :" />
+                  <TableView fx:id="tvAttributionsTaches" prefHeight="132.0" prefWidth="530.0" style="-fx-background-color: #F2EEFF;">
+                    <columns>
+                        <TableColumn fx:id="colNomTache" prefWidth="128.0" text="Tache" />
+                      <TableColumn fx:id="colNomBenevole" prefWidth="97.0" text="Nom" />
+                      <TableColumn fx:id="colPrenomBenevole" prefWidth="93.0" text="Prénom" />
+                        <TableColumn fx:id="colMailBenevole" prefWidth="237.0" text="Contact" />
+                    </columns>
+                  </TableView>
+               </children>
+            </VBox>
+         </children>
+      </HBox>
+      <HBox alignment="TOP_RIGHT" spacing="10.0">
+         <children>
+            <Button fx:id="bnFermerInfoEvent" mnemonicParsing="false" onMouseClicked="#clicFermerInfoEvent" prefWidth="100.0" style="-fx-background-color: #BFB2FF;" text="Fermer" />
+            <Button fx:id="bnModifInfoEvent" mnemonicParsing="false" onMouseClicked="#clicModifInfoEvent" prefWidth="100.0" style="-fx-background-color: #BFB2FF;" text="Modifier" />
+         </children>
+         <padding>
+            <Insets left="100.0" top="20.0" />
+         </padding>
+      </HBox>
+   </children>
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+</VBox>

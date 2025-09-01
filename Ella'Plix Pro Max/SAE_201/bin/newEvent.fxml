@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="250.0" prefWidth="365.0" spacing="20.0" style="-fx-border-color: #818AFF; -fx-border-width: 3px;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="vue.CtrlNewEvent">
+   <children>
+      <HBox alignment="CENTER_LEFT">
+         <children>
+            <Label minWidth="0.0" prefHeight="18.0" prefWidth="45.0" style="-fx-border-color: #BE8FFA; -fx-border-width: 0 0 2 2; -fx-font-weight: bold;" text="Nom : ">
+               <HBox.margin>
+                  <Insets right="5.0" />
+               </HBox.margin></Label>
+            <TextField fx:id="txtNomNewEvent" prefHeight="26.0" prefWidth="271.0" style="-fx-border-color: #BFB2FF; -fx-background-color: #F2EEFF; -fx-border-radius: 5;" />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER_LEFT" layoutX="20.0" layoutY="20.0">
+         <children>
+            <Label minWidth="100.0" style="-fx-border-color: #BE8FFA; -fx-border-width: 0 0 2 2;" text="Type d'évènement : " />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER_LEFT" layoutX="20.0" layoutY="65.0">
+         <children>
+            <RadioButton fx:id="bnRadioGala" mnemonicParsing="false" onMouseClicked="#GalaSelectionne" selected="true" text="Gala">
+               <toggleGroup>
+                  <ToggleGroup fx:id="evenement" />
+               </toggleGroup></RadioButton>
+         </children>
+      </HBox>
+      <HBox alignment="CENTER_LEFT" layoutX="20.0" layoutY="110.0">
+         <children>
+            <RadioButton fx:id="bnRadioSoireeDansante" mnemonicParsing="false" onMouseClicked="#SaSelectionne" text="Soirée Dansante" toggleGroup="$evenement" />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER_RIGHT" spacing="10.0">
+         <children>
+            <Button fx:id="bnAnnulerNewEvent" mnemonicParsing="false" onMouseClicked="#clicAnnulerNewEvent" prefWidth="100.0" style="-fx-background-color: #BFB2FF;" text="Annuler" />
+            <Button fx:id="bnOKNewEvent" mnemonicParsing="false" onMouseClicked="#clicOKNewEvent" prefWidth="100.0" style="-fx-background-color: #BFB2FF;" text="OK" />
+         </children>
+         <VBox.margin>
+            <Insets top="15.0" />
+         </VBox.margin>
+      </HBox>
+   </children>
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+</VBox>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="725.0" prefWidth="465.0" spacing="20.0" style="-fx-border-color: #818AFF; -fx-border-width: 2;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="vue.CtrlModifEvent">
+   <children>
+      <HBox alignment="CENTER_LEFT" layoutX="20.0" layoutY="20.0">
+         <children>
+            <Label minWidth="10.0" style="-fx-border-color: #BE8FFA; -fx-border-width: 0 0 2 2; -fx-font-weight: bold;" text="Nom : ">
+               <HBox.margin>
+                  <Insets right="55.0" />
+               </HBox.margin></Label>
+            <TextField fx:id="txtNom" minWidth="250.0" style="-fx-background-color: #F2EEFF; -fx-border-color: #BFB2FF; -fx-border-radius: 5;" />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER_LEFT" layoutX="20.0" layoutY="155.0">
+         <children>
+            <Label minWidth="100.0" text="Date :" />
+            <DatePicker fx:id="dateEvent" promptText="25/04/2024" style="-fx-background-color: #BFB2FF;" />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER_LEFT" layoutX="20.0" layoutY="110.0">
+         <children>
+            <Label minWidth="100.0" text="Lieu :" />
+            <ComboBox fx:id="cbLieuChoisi" minWidth="100.0" style="-fx-background-color: #F2EEFF; -fx-border-color: #BFB2FF; -fx-border-radius: 5;" />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER_LEFT" layoutX="20.0" layoutY="200.0">
+         <children>
+            <Label minWidth="100.0" text="Prix entrée :" />
+            <TextField fx:id="txtPrix" minWidth="100.0" style="-fx-border-color: #BFB2FF; -fx-background-color: #F2EEFF; -fx-border-radius: 5;" />
+            <Label text="  euros" />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER_LEFT" layoutX="20.0" layoutY="245.0" spacing="20.0">
+         <children>
+            <VBox prefHeight="200.0" prefWidth="278.0">
+               <children>
+                  <Label text="Sponsors :" />
+                  <ListView fx:id="lvSponsorsMdEvent" prefHeight="182.0" prefWidth="280.0" style="-fx-background-color: #F2EEFF;" />
+               </children>
+            </VBox>
+            <VBox prefHeight="200.0" prefWidth="100.0" spacing="5.0">
+               <children>
+                  <ComboBox fx:id="toutLesSponsorsmodifEvent" prefWidth="150.0" style="-fx-background-color: #BFB2FF;" />
+                  <Button fx:id="bnAjouterModifEvent" mnemonicParsing="false" onMouseClicked="#clicAjouterSponsorModifEvent" prefWidth="100.0" style="-fx-background-color: #BFB2FF;" text="Ajouter" />
+                  <Button fx:id="bnSupprimerModifEvent" mnemonicParsing="false" onMouseClicked="#SupprimerSponsorModifEvent" prefWidth="100.0" style="-fx-background-color: #BFB2FF;" text="Supprimer" />
+               </children>
+               <HBox.margin>
+                  <Insets />
+               </HBox.margin>
+               <padding>
+                  <Insets top="20.0" />
+               </padding>
+            </VBox>
+         </children>
+      </HBox>
+      <HBox alignment="CENTER_LEFT" layoutX="20.0" layoutY="290.0" spacing="20.0">
+         <children>
+            <VBox prefHeight="200.0" prefWidth="280.0">
+               <children>
+                  <Label text="Taches :" />
+                  <ListView fx:id="lvTachesMdEvent" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #F2EEFF;" />
+               </children>
+            </VBox>
+            <VBox prefHeight="200.0" prefWidth="100.0" spacing="5.0">
+               <children>
+                  <Button fx:id="bnAjouterTacheModifEvent" mnemonicParsing="false" onMouseClicked="#clicAjouterTacheModifEvent" prefHeight="0.0" prefWidth="100.0" style="-fx-background-color: #BFB2FF;" text="Ajouter" />
+                  <Button fx:id="bnModifierTacheModifEvent" mnemonicParsing="false" onMouseClicked="#clicModifierTacheModifEvent" prefWidth="100.0" style="-fx-background-color: #BFB2FF;" text="Modifier" />
+                  <Button fx:id="bnSupprimerTacheModifEvent" mnemonicParsing="false" onMouseClicked="#clicSupprimerTacheModifEvent" prefWidth="100.0" style="-fx-background-color: #BFB2FF;" text="Supprimer" />
+               </children>
+               <HBox.margin>
+                  <Insets top="20.0" />
+               </HBox.margin>
+            </VBox>
+         </children>
+      </HBox>
+      <HBox alignment="TOP_RIGHT" spacing="10.0">
+         <children>
+            <Button fx:id="bnAnnuler" mnemonicParsing="false" onMouseClicked="#clicAnnulerModifEvent" prefWidth="100.0" style="-fx-background-color: #BFB2FF;" text="Annuler" />
+            <Button fx:id="bnOKModifEvent" mnemonicParsing="false" onMouseClicked="#clicOKModifEvent" prefWidth="100.0" style="-fx-background-color: #BFB2FF;" text="OK" />
+         </children>
+      </HBox>
+   </children>
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+</VBox>
